@@ -1,0 +1,37 @@
+# OS / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Netlify
+.netlify/
+
+# Dados sensiveis — NUNCA commitar
+*.db
+*.sqlite
+*.sqlite3
+*.env
+.env.*
+secrets/
+**/brand.json
+**/brands/*.json
+!**/brands/minimal.json
+jarvis.db*

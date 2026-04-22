@@ -1,0 +1,21 @@
+# Netlify config — jarvis-scripts
+# Serve HTML estatico de dashboards/ sem build step.
+
+[build]
+  publish = "dashboards"
+  command = ""
+
+# Redireciona raiz para index
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+
+# Security headers basicos
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"

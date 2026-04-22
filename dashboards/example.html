@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Exemplo de Dashboard — jarvis-scripts</title>
+  <style>
+    :root { --bg:#0f1115; --card:#171a21; --fg:#e6e6e6; --muted:#8a8f98; --accent:#7cc4ff; }
+    body { margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+           background:var(--bg); color:var(--fg); padding:2rem; }
+    .wrap { max-width: 960px; margin:0 auto; }
+    h1 { margin:0 0 0.5rem; font-weight:600; }
+    p.tag { color: var(--muted); margin-top:0; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin-top:2rem; }
+    .card { background:var(--card); border-radius:10px; padding:1.25rem; }
+    .card .v { font-size:2rem; font-weight:600; color:var(--accent); }
+    .card .k { color:var(--muted); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Dashboard de Exemplo</h1>
+    <p class="tag">Template estatico — substitua os valores pelo output do seu gerador.</p>
+    <div class="grid">
+      <div class="card"><div class="k">Tasks abertas</div><div class="v">--</div></div>
+      <div class="card"><div class="k">Concluidas (7d)</div><div class="v">--</div></div>
+      <div class="card"><div class="k">Decisoes (30d)</div><div class="v">--</div></div>
+      <div class="card"><div class="k">Saude</div><div class="v">--</div></div>
+    </div>
+  </div>
+</body>
+</html>
